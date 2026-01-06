@@ -201,7 +201,7 @@ wheels = [
 ]
 
 [[package]]
-name = "endfield-essence-etching-probability"
+name = "endfield-essence-analysis"
 version = "0.1.0"
 source = { virtual = "." }
 dependencies = [

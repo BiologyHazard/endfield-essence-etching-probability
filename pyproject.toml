@@ -1,7 +1,7 @@
 [project]
-name = "endfield-essence-etching-probability"
+name = "endfield-essence-analysis"
 version = "0.1.0"
-description = "Add your description here"
+description = "Endfield essence analysis"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
